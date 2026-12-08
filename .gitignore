@@ -1,0 +1,24 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle và file build
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Cấu hình máy cá nhân và khóa bí mật
+local.properties
+*.jks
+*.keystore
+
+# File cài đặt sinh ra khi build
+*.apk
+*.aab
+
+# Rác của hệ điều hành và log
+.DS_Store
+Thumbs.db
+*.log
